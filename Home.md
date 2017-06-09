@@ -9,6 +9,8 @@ cia-ranaの備忘録
 
 ## Link
 
+- [GitHub](https://github.com/cia-rana)
+- [Gist](https://gist.github.com/cia-rana)
 - [Twitter](https://twitter.com/cia_rana)
 - [Qiita](http://qiita.com/cia_rana)
 - [Mastodon - qiitadon.com](https://qiitadon.com/@cia_rana)
