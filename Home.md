@@ -4,7 +4,7 @@ cia-ranaの備忘録
 
 ## Menu
 
-### Computer Vision Algorithms
+### Computer Vision
 
 - [KAZE Features](https://github.com/cia-rana/adversaria/wiki/KAZE-Features)
 
