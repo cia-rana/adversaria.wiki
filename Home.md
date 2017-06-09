@@ -6,6 +6,10 @@ cia-ranaの備忘録
 
 - [KAZE Features](https://github.com/cia-rana/adversaria/wiki/KAZE-Features)
 
+## Data Formats
+
+- [APNG](https://github.com/cia-rana/adversaria/wiki/APNG%E3%81%AE%E6%A7%8B%E9%80%A0)
+
 ## Menu
 ### 書籍内容まとめ
 
