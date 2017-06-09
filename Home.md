@@ -2,15 +2,16 @@
 
 cia-ranaの備忘録
 
-## Computer Vision Algorithms
+## Menu
+
+### Computer Vision Algorithms
 
 - [KAZE Features](https://github.com/cia-rana/adversaria/wiki/KAZE-Features)
 
-## Data Formats
+### Data Formats
 
 - [APNG](https://github.com/cia-rana/adversaria/wiki/APNG%E3%81%AE%E6%A7%8B%E9%80%A0)
 
-## Menu
 ### 書籍内容まとめ
 
 - [FPGA](https://github.com/cia-rana/adversaria/wiki/FPGA%E3%81%AE%E9%96%A2%E9%80%A3%E6%9B%B8%E7%B1%8D%E3%81%AE%E5%86%85%E5%AE%B9%E3%81%BE%E3%81%A8%E3%82%81)
