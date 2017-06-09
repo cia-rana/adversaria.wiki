@@ -111,3 +111,8 @@ Frame Dataチャンク。'IDAT'と同じ目的のデータ。先頭がシーケ�
 
 ## 参考
 - [Animated PNG graphics - developer.mozilla.org](https://developer.mozilla.org/ja/docs/Animated_PNG_graphics)
+
+## その他
+
+- [GoによるAPNGエンコーダ](https://github.com/cia-rana/goapng)
+- [Re:ゼロから始めないAPNGエンコーダ - Qiita（goapngの紹介）](http://qiita.com/cia_rana/items/18c78e0233e117b22af6)
