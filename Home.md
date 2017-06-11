@@ -7,6 +7,7 @@ cia-ranaの備忘録
 ### Computer Vision
 
 - [KAZE Features](https://github.com/cia-rana/adversaria/wiki/KAZE-Features)
+- [Local features](https://github.com/cia-rana/adversaria/wiki/Local-features)
 - [OSS of 3D Reconstruction](https://github.com/cia-rana/adversaria/wiki/OSS-of-3D-Reconstruction)
 
 ### Data Formats
