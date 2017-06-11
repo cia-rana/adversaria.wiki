@@ -1,1 +1,1 @@
-cia-rana's  adversaria / [Twitter](https://twitter.com/cia_rana)
+cia-rana's  adversaria | [Twitter](https://twitter.com/cia_rana)
