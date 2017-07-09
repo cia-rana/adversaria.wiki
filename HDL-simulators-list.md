@@ -1,0 +1,11 @@
+- Verilog-XL
+- NCVerilog
+- VCS
+- Finism
+- Aldec
+- ModelSim
+- Icarus Verilog
+- Verilator
+
+- Altera Quartus
+- Xilinx ISE
