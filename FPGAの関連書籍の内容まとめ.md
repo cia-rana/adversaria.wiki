@@ -63,3 +63,8 @@ FPGA全体を俯瞰する書籍．
 
 - Sarah L. Harris, David Money Harris, 天野 英晴，ほか
 - エスアイビー・アクセス
+
+## Architectures for Computer Vision: From Algorithm to Chip with Verilog
+
+- Hong Jeong
+- Wiley
