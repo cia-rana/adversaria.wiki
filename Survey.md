@@ -45,3 +45,7 @@
 ## 汎用デジタルカメラを用いた２視点からの３次元復元
 - 酒井 修二, 高橋 徹, 伊藤康一, 青木 孝文, 運天 弘樹
 - 研究報告コンピュータビジョンとイメージメディア（CVIM）, 2011.
+
+## Towards Hardware Stereoscopic 3D Reconstruction - A Real-Time FPGA Computation of the Disparity Map
+- Quentin Gautier, Alexandria Shearer, Janarbek Matai, Dustin Richmond, Pingfan Meng, Ryan Kastner
+- Field-Programmable Technology (FPT), 2014.
