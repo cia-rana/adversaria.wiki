@@ -1,6 +1,7 @@
 ## Accurate and Efficient Stereo Processing by Semi-Global Matching and Mutual Information
 - Heiko Hirschmuller
 - IEEE Conference on Computer Vision and Pattern Recognition (CVPR), San Diego, CA, USA, June 20-26, 2005.
+- 画素単位の相互情報量によるマッチングでグローバル最適を近似する（多くの1次元制約を合わせて2次元スムース制約を最適化する）
 
 ## A SUB-PIXEL STEREO CORRESPONDENCE TECHNIQUE BASED ON 1D PHASE-ONLY CORRELATION
 - Takuma Shibahara, Takafumi Aoki, Hiroshi Nakajima, Koji Kobayashi
