@@ -1,12 +1,47 @@
 ## Accurate and Efficient Stereo Processing by Semi-Global Matching and Mutual Information
+- Heiko Hirschmuller
+- IEEE Conference on Computer Vision and Pattern Recognition (CVPR), San Diego, CA, USA, June 20-26, 2005.
+
 ## A SUB-PIXEL STEREO CORRESPONDENCE TECHNIQUE BASED ON 1D PHASE-ONLY CORRELATION
+- Takuma Shibahara, Takafumi Aoki, Hiroshi Nakajima, Koji Kobayashi
+- Image Processing, 2007. ICIP 2007.
+
 ## Efficient Deep Learning for Stereo Matching
+- Wenjie Luo, Alexander G. Schwing, Raquel Urtasun
+- Computer Vision and Pattern Recognition (CVPR), 2016.
+
 ## Efficient Large-Scale Stereo Matching
+- Andreas Geiger, Martin Roser, Raquel Urtasun
+- Asian Conference on Computer Vision (ACCV), 2010.
+
 ## Evaluation of Stereo Matching Costs on Images with Radiometric Differences
+- Heiko Hirschmuller, Daniel Scharstein
+- IEEE Transactions on Pattern Analysis and Machine Intelligence, 2009.
+
 ## Extended Dynamic Programming and Fast Multidimensional Search Algorithm for Energy Minization in Stereo and Motion
+- Mikhail G. Mozerov
+- Computer Vision and Pattern Recognition, 2014.
+
 ## High-Performance and Tunable Stereo Reconstruction
+- Sudeep Pillai, Srikumar Ramalingam, John J. Leonard
+- Computer Vision and Pattern Recognition, 2016
+
 ## OpenCL-Based Design of an FPGA Accelerator for Phase-Based Correspondence Matching
+- Shunsuke Tatsumi, Masanori Hariyama, Mamoru Miura, Koichi Ito, Takafumi Aoki
+- International Conference on Parallel and Distributed Processing Techniques and Applications(PDPTA), 2015.
+
 ## Real-time and Low Latency Embedded Computer Vision Hardware Based on a Combination of FPGA and Mobile CPU
+- Dominik Honegger, Helen Oleynikova, Marc Pollefeys
+- Intelligent Robots and Systems (IROS 2014), 2014.
+
 ## Real-Time Stereo Vision System using Semi-Global Matching Disparity Estimation: Architecture and FPGA-Implementation
+- Christian Banz, Sebastian Hesselbarth, Holger Flatt, Holger Blume, Peter Pirsch
+- Embedded Computer Systems (SAMOS), 2010.
+
 ## Stereo Processing by Semi-Global Matching and Mutual Information
+- Heiko Hirschmuller
+- IEEE Transactions on Pattern Analysis and Machine Intelligence, 2008.
+
 ## 汎用デジタルカメラを用いた２視点からの３次元復元
+- 酒井 修二, 高橋 徹, 伊藤康一, 青木 孝文, 運天 弘樹
+- 研究報告コンピュータビジョンとイメージメディア（CVIM）, 2011.
