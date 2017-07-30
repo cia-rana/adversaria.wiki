@@ -38,6 +38,10 @@
 ## Real-time and Low Latency Embedded Computer Vision Hardware Based on a Combination of FPGA and Mobile CPU
 - Dominik Honegger, Helen Oleynikova, Marc Pollefeys
 - Intelligent Robots and Systems (IROS 2014), 2014.
+- スマホとイメージセンサとの間にアクセラレータとしてFPGAを追加する
+- コンピュータビジョンへの適用例として、Semi Global Matching Algorithm を実装する
+- 752x480の画像で60Hz
+- FPGA: Xilinx Artix7 XC7A100T, CPU: Samsung Exynos 4412 System on Chip
 
 ## Real-Time Stereo Vision System using Semi-Global Matching Disparity Estimation: Architecture and FPGA-Implementation
 - Christian Banz, Sebastian Hesselbarth, Holger Flatt, Holger Blume, Peter Pirsch
