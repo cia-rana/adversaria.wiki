@@ -45,7 +45,7 @@
 
 ## Real-Time Stereo Vision System using Semi-Global Matching Disparity Estimation: Architecture and FPGA-Implementation
 - Christian Banz, Sebastian Hesselbarth, Holger Flatt, Holger Blume, Peter Pirsch
-- Embedded Computer Systems (SAMOS), 2010.
+- Embedded Computer Systems: Architectures, Modeling, and Simulation (SAMOS), 2010.
 
 ## Stereo Processing by Semi-Global Matching and Mutual Information
 - Heiko Hirschmuller
