@@ -25,6 +25,11 @@
 ## High-Performance and Tunable Stereo Reconstruction
 - Sudeep Pillai, Srikumar Ramalingam, John J. Leonard
 - Computer Vision and Pattern Recognition, 2016
+- 視差推定アルゴリズム
+- Semi-Dense Reconstruction 用の高速深度検証ステップを用いて得られたステレオ画像から部分的な平面メッシュを構成しシーンデプスを反復近似する
+- そのメッシュは初めはスパースな対応点から作られ、再帰的にメッシュを細かくして必要な部分だけ抜き出していき、望みのステレオ視差を提供する
+- 品質や実行時間を望み通りにできる
+- VGA画質、CPU（Intel(R) Core(TM) i7-3920XM CPU @ 2.90GHz）シングルスレッドで最大120Hz
 
 ## OpenCL-Based Design of an FPGA Accelerator for Phase-Based Correspondence Matching
 - Shunsuke Tatsumi, Masanori Hariyama, Mamoru Miura, Koichi Ito, Takafumi Aoki
