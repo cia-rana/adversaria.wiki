@@ -2,6 +2,7 @@
 - Heiko Hirschmuller
 - IEEE Conference on Computer Vision and Pattern Recognition (CVPR), San Diego, CA, USA, June 20-26, 2005.
 - 画素単位の相互情報量によるマッチングでグローバル最適を近似する（多くの1次元制約を合わせて2次元スムース制約を最適化する）
+- Note: 相互情報量・・・2つの確率変数の依存関係を表す。値が小さいほど（最小値は0）関係はなく、一方で値が大きいほど（最大値は1）関係があると判断する
 
 ## A SUB-PIXEL STEREO CORRESPONDENCE TECHNIQUE BASED ON 1D PHASE-ONLY CORRELATION
 - Takuma Shibahara, Takafumi Aoki, Hiroshi Nakajima, Koji Kobayashi
