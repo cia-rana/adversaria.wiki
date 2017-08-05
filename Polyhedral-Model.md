@@ -8,6 +8,32 @@
   - Code generation: ループポリトープから変換を行ったコードを生成する
 - 適用できるのは静的で予測可能なループの部分のみである（より一般的にデータ依存性を制御するフローに用いられる例もある）
 
+## Applications
+- Program analysis
+  - Dependence analysis
+  - Array expansion and single assignment transformation
+  - Liveness and reuse/locality analysis of array elements
+  - Array region analysis and approximations
+- Scheduling theory
+  - Farkas lemma and multi-dimensional scheduling
+  - Automatic vectorization and parallelization of nested loops
+  - Link with loop transformations(interchange, fusion, retiming, etc.)
+  - Loop tiling and tiling models
+- Program verification
+  - Computability and decidability
+  - Program termination
+  - Race detections
+- Mapping algorithms
+  - Systolic array design
+  - Memory mapping with memory reuse
+  - Iteration counting(WCET, Worst-Case Execution Time)
+- Parallelizing compiler developments
+  - Hardware synthesis
+  - Automatic vectorizers/parallelizers
+  - Compilation for GPUs
+  - Iterative compilation
+  - Binary optimizations and runtime optimizations
+
 ## 参考
 - [polyhedral.info](http://polyhedral.info/)
 - [An Overview to Polyhedral Model - Indiana University, Computer Science](https://www.cs.indiana.edu/~achauhan/Teaching/B629/2010-Fall/StudentPresns/PolyhedralModelOverview.pdf)
