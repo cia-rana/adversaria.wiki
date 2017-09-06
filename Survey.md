@@ -7,7 +7,7 @@
   - 最適解の近似を最小化問題として捉えるには、相互情報量が最大である必要があるため、相互情報量に-1を乗算した値を最小にすれば良い
 - Semi-Global Matchingの主な流れ
   1. Cost computation
-  1. cost aggregation
+  1. Cost aggregation
   1. Minimum cost determination
   1. Sub-pixel interpolation
   1. Median filter
