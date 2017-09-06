@@ -4,6 +4,10 @@
 - 画素単位の相互情報量によるマッチングでグローバル最適を近似する（多くの1次元制約を合わせて2次元スムース制約を最適化する）
 - Note: 相互情報量・・・2つの確率変数の依存関係を表す。値が小さいほど（最小値は0）関係はなく、一方で値が大きいほど（最大値は1）関係があると判断する
 
+## Stereo Processing by Semi-Global Matching and Mutual Information
+- Heiko Hirschmuller
+- IEEE Transactions on Pattern Analysis and Machine Intelligence, 2008.
+
 ## A SUB-PIXEL STEREO CORRESPONDENCE TECHNIQUE BASED ON 1D PHASE-ONLY CORRELATION
 - Takuma Shibahara, Takafumi Aoki, Hiroshi Nakajima, Koji Kobayashi
 - Image Processing, 2007. ICIP 2007.
@@ -48,10 +52,6 @@
 ## Real-Time Stereo Vision System using Semi-Global Matching Disparity Estimation: Architecture and FPGA-Implementation
 - Christian Banz, Sebastian Hesselbarth, Holger Flatt, Holger Blume, Peter Pirsch
 - Embedded Computer Systems: Architectures, Modeling, and Simulation (SAMOS), 2010.
-
-## Stereo Processing by Semi-Global Matching and Mutual Information
-- Heiko Hirschmuller
-- IEEE Transactions on Pattern Analysis and Machine Intelligence, 2008.
 
 ## 汎用デジタルカメラを用いた２視点からの３次元復元
 - 酒井 修二, 高橋 徹, 伊藤康一, 青木 孝文, 運天 弘樹
