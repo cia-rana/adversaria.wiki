@@ -69,3 +69,5 @@
 ## Towards Hardware Stereoscopic 3D Reconstruction - A Real-Time FPGA Computation of the Disparity Map
 - Quentin Gautier, Alexandria Shearer, Janarbek Matai, Dustin Richmond, Pingfan Meng, Ryan Kastner
 - Field-Programmable Technology (FPT), 2014.
+
+## MGM: A Significantly More Global Matching for Stereovision
