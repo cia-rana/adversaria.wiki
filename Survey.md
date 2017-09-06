@@ -1,8 +1,10 @@
 ## Accurate and Efficient Stereo Processing by Semi-Global Matching and Mutual Information
 - Heiko Hirschmuller
 - IEEE Conference on Computer Vision and Pattern Recognition (CVPR), San Diego, CA, USA, June 20-26, 2005.
-- 画素単位の相互情報量によるマッチングでグローバル最適を近似する（多くの1次元制約を合わせて2次元スムース制約を最適化する）
-- Note: 相互情報量・・・2つの確率変数の依存関係を表す。値が小さいほど（最小値は0）関係はなく、一方で値が大きいほど（最大値は1）関係があると判断する
+- 画素単位の相互情報量をコスト関数としたマッチングでグローバル最適を近似する（多くの1次元制約を合わせて2次元スムース制約を最適化する）
+  - 画像の輝度分布に関する相互情報量を離散的に計算する
+  - 相互情報量とは、2つの確率変数の依存関係を表す。値が小さいほど（最小値は0）関係はなく、一方で値が大きいほど（最大値は1）関係があると判断する
+  - 最適解の近似を最小化問題として捉えるには、相互情報量が最大である必要があるため、相互情報量に-1を乗算した値を最小にすれば良い
 
 ## Stereo Processing by Semi-Global Matching and Mutual Information
 - Heiko Hirschmuller
