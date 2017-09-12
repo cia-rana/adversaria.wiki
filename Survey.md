@@ -126,3 +126,7 @@
 - Matteo Poggi, Stefano Mattoccia
 - International Conference on 3D Imaging (IC3D), 2016
 - 最近のSGMは min-sum Belief Propagation algorithm を用いるものが多いが、この論文ではMRFを元にSGMの計算を行っている
+- Introduction
+  - ステレオマッチングはローカルとグローバルな手法に大別される
+  - ローカルな手法は画素毎に独立した特徴（量・点）を左右画像で比較して対応点を求める
+  - グローバルな手法はたいてい画像全体に対するマルコフ確率場などのエネルギー関数（コスト関数）の最小化を行う。ただし、NP困難であるため近似手法が用いられる
