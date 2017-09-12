@@ -71,6 +71,9 @@
 - Field-Programmable Technology (FPT), 2014.
 
 ## MGM: A Significantly More Global Matching for Stereovision
+- Gabriele Facciolo, Carlo de Franchis, Enric Meinhardt
+- British Machine Vision Conference (BMVC), 2015
+- [HP](http://dev.ipol.im/~facciolo/mgm/)
 
 ## 画素単位の大域的な木に基づくステレオマッチング
 - 高瀬 竜一, 西卓郎, 吉見 隆, 河井 良浩
@@ -100,6 +103,26 @@
   - 主方向コストの枝は、画像に対し水平または垂直に伸びる枝である
   - 副方向コストの枝は、注目画素に対し斜めの4方向に伸びる枝である
 - 主方向コスト
+  - 注目画素の主方向（上下左右）のコストは、上下左右それぞれ1回の画像走査、つまり4回の画像走査で計算できる
+  - コスト計算は動的計画法によって行う
 - 副方向コスト
+  - 副方向（右下、右上、左上、左下）のコストは、主方向のコストを求める際に同時に（ついでに）計算できるので、副方向のコスト計算における画像走査は0回である
+  - ついでの副方向のコスト計算も動的計画法によって行う
 - 集約コスト
   - 主方向コストと副方向コストを集約する
+  - 主方向、副方向のコストはともに動的計画法で求めているので、あとは集約関数によって集約するだけである
+  - コストを集約するまでに必要な画像走査の回数は、SGMが2回に対し提案手法は4回必要なため、計算コストが嵩むが定数倍に抑えられる
+  - つまり計算量はSGMがO(2WHD)=O(WHD)に対し、提案手法はO(4WHD)=O(WHD)である
+- 視差の計算
+  - 視差の計算はWinner Takes All（WTA）を用いる
+  - 誤差対応を削除する
+    - 対象の誤りと思われる部分に削除マークをつける
+  - 視差画像を適度に整え、詳細化する
+    - 削除マークがつけられた領域の穴埋めを行う
+    - 視差画像を等角フィッティングを用いてサブピクセル化する
+    - メディアンフィルタを用いてエッジ保存平滑化を行う
+
+## Evaluation of variants of the SGM algorithm aimed at implementation on embedded or reconfigurable devices
+- Matteo Poggi, Stefano Mattoccia
+- International Conference on 3D Imaging (IC3D), 2016
+- 最近のSGMは min-sum Belief Propagation algorithm を用いるものが多いが、この論文ではMRFを元にSGMの計算を行っている
