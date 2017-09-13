@@ -61,6 +61,8 @@
 ## Real-Time Stereo Vision System using Semi-Global Matching Disparity Estimation: Architecture and FPGA-Implementation
 - Christian Banz, Sebastian Hesselbarth, Holger Flatt, Holger Blume, Peter Pirsch
 - Embedded Computer Systems: Architectures, Modeling, and Simulation (SAMOS), 2010.
+- マッチングコストは$C(p,d)=|R_b(p_x,y)-R_m(p_x-d,y)|$と表現する
+  - ただし、$p=[p_x,p_y]$である。また、$R(p)=||{p' \in A(p) | I(p') < I(p)}||$はarea-based non-parametric rank-transformと呼ばれ、画素pまわりのMxMの正方形A(p)に含まれるp'に対しI(p')<I(p)であるようなp'の数を表す（[CENSUS変換](https://gist.github.com/cia-rana/fe3b97ea46d123b71d17263230c906c5)したとき立っているビットの数、みたい）
 
 ## 汎用デジタルカメラを用いた２視点からの３次元復元
 - 酒井 修二, 高橋 徹, 伊藤康一, 青木 孝文, 運天 弘樹
