@@ -68,3 +68,8 @@ FPGA全体を俯瞰する書籍．
 
 - Hong Jeong
 - Wiley
+
+## Design for Embedded Image Processing on FPGAs
+
+- Donald G
+- Wiley
