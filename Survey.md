@@ -61,8 +61,18 @@
 ## Real-Time Stereo Vision System using Semi-Global Matching Disparity Estimation: Architecture and FPGA-Implementation
 - Christian Banz, Sebastian Hesselbarth, Holger Flatt, Holger Blume, Peter Pirsch
 - Embedded Computer Systems: Architectures, Modeling, and Simulation (SAMOS), 2010.
-- マッチングコストは$C(p,d)=|R_b(p_x,y)-R_m(p_x-d,y)|$と表現する
-  - ただし、$p=[p_x,p_y]$である。また、$R(p)=||{p' \in A(p) | I(p') < I(p)}||$はarea-based non-parametric rank-transformと呼ばれ、画素pまわりのMxMの正方形A(p)に含まれるp'に対しI(p')<I(p)であるようなp'の数を表す（[CENSUS変換](https://gist.github.com/cia-rana/fe3b97ea46d123b71d17263230c906c5)したとき立っているビットの数、みたい）
+- マッチングコストは$C(**p**,d)=|R_b(p_x,y)-R_m(p_x-d,y)|$と表現する
+  - ただし、$**p**=[p_x,p_y]$である。また、$R(**p**)=||{**p'** ∈ **A**(**p**) | I(**p**') < I(**p**)}||$はarea-based non-parametric rank-transformと呼ばれ、画素**p**まわりのMxMの正方形**A**(**p**)に含まれる**p**'に対し$I(**p**') < I(**p**)$であるような**p**'の数を表す（[CENSUS変換](https://gist.github.com/cia-rana/fe3b97ea46d123b71d17263230c906c5)したとき立っているビットの数、みたい）
+- パスコストは
+  - P_1を視差変化に対するコスト、P_2を不連続な視差に対するコストとすると、
+```
+$$
+L_r(p, d) = C(p, d) + \min[ L_r(p-r, d),
+                            L_r(p-r, d-1) + P_1,
+                            L_r(p-r, d+1) + P_1,
+                            \min_{i}L_r(p-r, i) + P_2 ] - \min_{l}L_r(p-r, l)
+$$
+```
 
 ## 汎用デジタルカメラを用いた２視点からの３次元復元
 - 酒井 修二, 高橋 徹, 伊藤康一, 青木 孝文, 運天 弘樹
@@ -132,3 +142,7 @@
   - ステレオマッチングはローカルとグローバルな手法に大別される
   - ローカルな手法は画素毎に独立した特徴（量・点）を左右画像で比較して対応点を求める
   - グローバルな手法はたいてい画像全体に対するマルコフ確率場などのエネルギー関数（コスト関数）の最小化を行う。ただし、NP困難であるため近似手法が用いられる
+
+## Real-time Stereo Vision FPGA Chip with Low Error Rate
+- S.Park, H. Jeong
+- Multimedia and Ubiquitous Engineering, International Conference on, 2007
