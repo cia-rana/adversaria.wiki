@@ -174,3 +174,7 @@ $$
 ## PolyFit: Polygonal Surface Reconstruction from Point Clouds
 - Liangliang Nan, Peter Wonka
 - ICCV, 2017
+
+## Semi-Global Matching – Motivation, Developments and Applications
+- HEIKO HIRSCHMÜLLER, Oberpfaffenhofen
+- Photogrammetric Week, 2011, 173-184
