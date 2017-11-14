@@ -162,3 +162,15 @@ $$
 ## Real-time Stereo Vision FPGA Chip with Low Error Rate
 - S.Park, H. Jeong
 - Multimedia and Ubiquitous Engineering, International Conference on, 2007
+
+## Monocular Dense 3D Reconstruction of a Complex Dynamic Scene from Two Perspective Frames
+- Suryansh Kumar, Yuchao Dai, Hongdong Li
+- ICCV, 2017
+
+## “Maximizing Rigidity” Revisited: a Convex Programming Approach for Generic 3D Shape Reconstruction from Multiple Perspective Views
+- Pan Ji, Hongdong Li, Yuchao Dai, Ian Reid
+- ICCV, 2017
+
+## PolyFit: Polygonal Surface Reconstruction from Point Clouds
+- Liangliang Nan, Peter Wonka
+- ICCV, 2017
