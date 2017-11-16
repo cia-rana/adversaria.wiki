@@ -178,3 +178,7 @@ $$
 ## Semi-Global Matching – Motivation, Developments and Applications
 - HEIKO HIRSCHMÜLLER, Oberpfaffenhofen
 - Photogrammetric Week, 2011, 173-184
+
+## A Real-Time Low-Power Stereo Vision Engine Using Semi-Global Matching
+- Stefan K. Gehrig, Felix Eberli, Thomas Meyer
+- Proceedings of the 7th International Conference on Computer Vision Systems: Computer Vision Systems, 2009
