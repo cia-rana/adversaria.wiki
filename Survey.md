@@ -182,3 +182,4 @@ $$
 ## A Real-Time Low-Power Stereo Vision Engine Using Semi-Global Matching
 - Stefan K. Gehrig, Felix Eberli, Thomas Meyer
 - Proceedings of the 7th International Conference on Computer Vision Systems: Computer Vision Systems, 2009
+- 750x480/25Hz/Virtex4 FPGA
