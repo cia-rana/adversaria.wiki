@@ -187,3 +187,7 @@ $$
 ## SGM-Nets: Semi-global matching with neural networks
 - Akihito Seki, Marc Pollefeys
 - CVPR2017
+
+## Hardware module for low-resource and real-time stereo vision engine using semi-global matching approach
+- Lucas F. S. Cambuim, João P. F. Barbosa, Edna N. S. Barros
+- https://dl.acm.org/citation.cfm?id=3109992&CFID=829578710&CFTOKEN=72376668
