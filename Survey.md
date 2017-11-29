@@ -183,3 +183,7 @@ $$
 - Stefan K. Gehrig, Felix Eberli, Thomas Meyer
 - Proceedings of the 7th International Conference on Computer Vision Systems: Computer Vision Systems, 2009
 - 750x480/25Hz/Virtex4 FPGA
+
+## SGM-Nets: Semi-global matching with neural networks
+- Akihito Seki, Marc Pollefeys
+- CVPR2017
