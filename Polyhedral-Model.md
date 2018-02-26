@@ -6,7 +6,8 @@
   - Loop transformation: ポリトープ上でアフィン変換しループを変形する
   - Dependency test: ループポリトープ上で有効な変換を行うための数学手法
   - Code generation: ループポリトープから変換を行ったコードを生成する
-- 適用できるのは静的で予測可能なループの部分のみである（より一般的にデータ依存性を制御するフローに用いられる例もある）
+- 適用できるのは静的で予測可能なループ部分（SCoP: Static Control Parts）のみである
+  - より一般的にデータ依存性を制御するフローに用いられる例もある
 
 ## Applications
 - Program analysis
