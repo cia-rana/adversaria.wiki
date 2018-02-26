@@ -36,6 +36,6 @@
 
 ## 参考
 - [polyhedral.info](http://polyhedral.info/)
-- [An Overview to Polyhedral Model - Indiana University, Computer Science](https://www.cs.indiana.edu/~achauhan/Teaching/B629/2010-Fall/StudentPresns/PolyhedralModelOverview.pdf)
-- [The Polyhedral Model Is More Widely Applicable Than You Think](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.162.407&rep=rep1&type=pdf)
+- [An Overview to Polyhedral Model - Indiana University, Computer Science [pdf]](https://www.cs.indiana.edu/~achauhan/Teaching/B629/2010-Fall/StudentPresns/PolyhedralModelOverview.pdf)
+- [The Polyhedral Model Is More Widely Applicable Than You Think [pdf]](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.162.407&rep=rep1&type=pdf)
 - [Introduction to Polyhedral Compilation - SlideShare](https://www.slideshare.net/ahayashi10/introduction-to-polyhedral-compilation)
