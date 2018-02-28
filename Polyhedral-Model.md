@@ -2,10 +2,10 @@
 ## Polyhedral Model とは
 - 最適化や並列化を自動で行うフレームワーク
 - プログラムを代数的に表し、最適化のために複雑なスケジュールを構築したり探したりする
-  - Loop representation: ポリトープ（超多面体）を用いてプログラムを程よい粒度に分解する
-  - Loop transformation: ポリトープ上でアフィン変換しループを変形する
-  - Dependency test: ループポリトープ上で有効な変換を行うための数学手法
-  - Code generation: ループポリトープから「変換を行ったコード」を生成する
+  1. Loop representation: ポリトープ（超多面体）を用いてプログラムを程よい粒度に分解する
+  1. Loop transformation: ポリトープ上でアフィン変換しループを変形する
+  1. Dependency test: ループポリトープ上で有効な変換を行うための数学手法
+  1. Code generation: ループポリトープから「変換を行ったコード」を生成する
 - 適用できるのは静的で予測可能なループ部分（SCoP: Static Control Parts）のみである
   - より一般的にデータ依存性を制御するフローに用いられる例もある
 
