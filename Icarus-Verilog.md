@@ -30,3 +30,4 @@ Verilog（IEEE-1364） のシミュレーションと合成を行うツール。
 ## 参考
 - [Icarus Verilog - HP](http://iverilog.icarus.com/)
 - [Icarus Verilog - GitHub](https://github.com/steveicarus/iverilog/)
+- [The Icarus Verilog Wiki - iverilog.wikia.com](http://iverilog.wikia.com/wiki/Main_Page)
