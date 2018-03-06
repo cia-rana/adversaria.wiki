@@ -24,6 +24,9 @@ Verilog（IEEE-1364） のシミュレーションと合成を行うツール。
 ### Code Generation
 ### ATTRIBUTES
 
+## Icarus Verilog 開発者用
+[Developer Quick Start for Icarus Verilog](https://github.com/steveicarus/iverilog/blob/master/developer-quick-start.txt)
+
 ## 参考
 - [Icarus Verilog - HP](http://iverilog.icarus.com/)
 - [Icarus Verilog - GitHub](https://github.com/steveicarus/iverilog/)
