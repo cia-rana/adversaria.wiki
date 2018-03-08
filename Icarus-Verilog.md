@@ -3,16 +3,17 @@
 Verilog（IEEE-1364） のシミュレーションと合成を行うツール。Verilogのパーサーとネットリストのジェネレーターが含まれている。
 
 ## Icarus Verilog の構成
-- cadpli
-  - With the cadpli module, Icarus Verilog is able to load PLI1 applications that were compiled and linked to be dynamic loaded by Verilog-XL or NC-Verilog.
-- ivlpp
-  - A Verilog preprocessor that handles file inclusion and macro substitution.
-- vhdlpp
-  - The vhdlpp program stores libraries as directory that contain packages.
-- vpi
-  - For Verilog Procedural Interface.
-- vvp
-  - The VVP simulator takes as input source code not unlike assembly language for a conventional processor.
+### Compiler Components
+#### The compiler driver (driver/)
+#### The preprocessor (ivlpp/)
+#### The core compiler (root directory)
+#### The loadable code generators (tgt-*/)
+### Runtime Components
+#### The vvp runtime (vvp/)
+#### The system tasks implementations (vpi/)
+#### The PLI-1 compatibility library (libveriuser/)
+#### The Cadence PLI module compatibility module (cadpli/)
+### The Core Compiler
 
 ## Icarus Verilog の処理の流れ
 ### Preprocessing
