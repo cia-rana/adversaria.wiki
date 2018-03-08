@@ -23,7 +23,7 @@ VPI(PLI-2) で実装された Verilog の標準システムタスクのソース
 非推奨化された PLI-1 をサポートするためのディレクトリ。`vvp` ランタイムは PLI-1 を直接サポートせずに、PLI-2 を使ってそれをエミュレートする。
 
 #### The Cadence PLI module compatibility module (cadpli/)
-ある状況下では Verilog-XL 用に書かれた PLI-1 のソースコードを読み込み、実行できる。このディレクトリには Cadence PLI インターフェースを提供するモジュール用のソースコードが用意されている。
+ある特定の状況下では Verilog-XL 用に書かれた PLI-1 のソースコードを読み込みおよび実行ができる。このディレクトリには Cadence PLI インターフェースを提供するモジュール用のソースコードが用意されている。
 
 ### The Core Compiler
 `ivl` が Icarus Verilog の中で最も重要なバイナリで、Verilog のソースコードをコンパイルするコアコンパイラである。  
