@@ -15,7 +15,7 @@ Verilog のプリプロセッサ。Icarus Verilog では、`` `define ``, `` `in
 `ivl` は Icarus Verilog における Verilog のコンパイル処理に必要なほぼ全ての処理を行うコアプログラムである（ランタイムではない）。
 
 #### The loadable code generators (tgt-*/)
-字句解析および意味解析が終わった後、ロード可能なコードジェネレータを使って Icarus Verilog でサポートされたターゲット用のコードを生成する。`tgt-*` ディレクトリ群には Icarus Verilog がバンドルされたターゲットコードジェネレータのソースコードが用意されている。特に `tgt-vvp` ディレクトリには `vvp` ランタイム用のコードジェネレータが含まれている。
+字句解析および意味解析が終わった後、ロード可能なコードジェネレータを使って Icarus Verilog でサポートされたターゲット用のコードを生成する。`tgt-*` ディレクトリ群には Icarus Verilog がバンドルされたコードジェネレータのソースコードがターゲット毎に用意されている。特に `tgt-vvp` ディレクトリには `vvp` ランタイム用のコードジェネレータが含まれている。
 
 ### Runtime Components
 #### The vvp runtime (vvp/)
