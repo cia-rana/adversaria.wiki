@@ -6,7 +6,7 @@ Verilog（IEEE-1364） のシミュレーションと合成を行うツール。
 ### Compiler Components
 #### The compiler driver (driver/)
 #### The preprocessor (ivlpp/)
-#### The core compiler (root directory)
+#### The core compiler (ivl, root directory)
 #### The loadable code generators (tgt-*/)
 ### Runtime Components
 #### The vvp runtime (vvp/)
@@ -14,8 +14,8 @@ Verilog（IEEE-1364） のシミュレーションと合成を行うツール。
 #### The PLI-1 compatibility library (libveriuser/)
 #### The Cadence PLI module compatibility module (cadpli/)
 ### The Core Compiler
-`ivl` が Icarus Verilog の中で最も重要なバイナリで、Verilog のソースコードをコンパイルするコアコンパイラである。
-まずは Verilog を字句解析し、内部形式である `pform` に変換する。その後 `pform` は精緻化され `netlist` 形式に変換される。そして `netlist` はいくつかのファンクタ（最適化や任意の統合など）により、内部表現である `ivl_target` 形式に変換される。そして最後に、 `ivl_target` は `ivl_target.h` 経由でコードジェネレータへと渡される。
+`ivl` が Icarus Verilog の中で最も重要なバイナリで、Verilog のソースコードをコンパイルするコアコンパイラである。  
+まずは Verilog を字句解析し、内部形式である `pform` に変換する。その後 `pform` は精緻化され `netlist` 形式に変換される。そして `netlist` はいくつかのファンクタ（最適化や任意の統合など）により、内部表現である `ivl_target` 形式に変換される。そして最後に  `ivl_target` は `ivl_target.h` 経由でコードジェネレータへと渡される。
 
 ### Lexical Analysis
 
