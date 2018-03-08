@@ -3,14 +3,19 @@
 Verilog（IEEE-1364） のシミュレーションと合成を行うツール。Verilogのパーサーとネットリストのジェネレーターが含まれている。
 
 ## Icarus Verilog の構成
-### Compiler Components
 
+### Compiler Components
 #### The compiler driver (driver/)
+`iverilog` としてインストールされるバイナリ。このプログラムはコマンドライン引数を取り、コンパイルに必要なサブコマンドを順に実行する。
 
 #### The preprocessor (ivlpp/)
+Verilog のプリプロセッサ。Icarus Verilog では、`\`define`, `\`include`, `\`ifdef` などのコンパイラディレクティブが外部のプログラムに実装されている。`ivlpp` ディレクトリにはこのプログラムのソースコードが用意されている。
 
 #### The core compiler (ivl, root directory)
+`ivl` は Icarus Verilog における Verilog のコンパイル処理に必要なほぼ全ての処理を行うコアプログラムである（ランタイムではない）。
+
 #### The loadable code generators (tgt-*/)
+字句解析および意味解析が終わった後、ロード可能なコードジェネレータを使って Icarus Verilog でサポートされたターゲット用のコードを生成する。`tgt-*` ディレクトリ群には Icarus Verilog がバンドルされたターゲットコードジェネレータのソースコードが用意されている。特に `tgt-vvp` ディレクトリには `vvp` ランタイム用のコードジェネレータが含まれている。
 
 ### Runtime Components
 #### The vvp runtime (vvp/)
