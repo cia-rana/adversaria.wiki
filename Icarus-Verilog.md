@@ -9,7 +9,7 @@ Verilog（IEEE-1364） のシミュレーションと合成を行うツール。
 `iverilog` としてインストールされるバイナリ。このプログラムはコマンドライン引数を取り、コンパイルに必要なサブコマンドを順に実行する。
 
 #### The preprocessor (ivlpp/)
-Verilog のプリプロセッサ。Icarus Verilog では、`` `define ``, `` `include ``, `` `ifdef `` などのコンパイラディレクティブが外部のプログラムに実装されている。`ivlpp` ディレクトリにはこのプログラムのソースコードが用意されている。
+Verilog のプリプロセッサ。Icarus Verilog では、`` `define ``, `` `include ``, `` `ifdef `` などのコンパイラディレクティブは外部のプログラムに実装されている。`ivlpp` ディレクトリにはこのプログラムのソースコードが用意されている。
 
 #### The core compiler (ivl, root directory)
 `ivl` は Icarus Verilog における Verilog のコンパイル処理に必要なほぼ全ての処理を行うコアプログラムである（ランタイムではない）。
