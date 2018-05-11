@@ -11,3 +11,5 @@
   - https://img.atcoder.jp/hokudai-hitachi2017-2/editorial.pdf
 - A Quantum N-Queens Solver - arXiv.org
   - https://arxiv.org/abs/1803.00735
+- Adiabatic Quantum Algorithms for the NP-Complete Maximum-Weight Independent Set, Exact Cover and 3SAT Problems
+  - https://arxiv.org/abs/1004.2226
