@@ -75,3 +75,8 @@ FPGA全体を俯瞰する書籍．
 - Donald G
 - Wiley
 - 2011
+
+## Parallel Programming for FPGAs
+
+- http://kastner.ucsd.edu/hlsbook/
+- 本じゃないけど
