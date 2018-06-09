@@ -15,5 +15,7 @@
   - https://arxiv.org/abs/1004.2226
 
 ### Home Page
-- Quantum Computing Information Site（by フィックスターズ）
+- Quantum Computing Information Site - フィックスターズ
   - https://quantum.fixstars.com/
+- 量子コンピュータ・量子情報の講義ノートPDF。 量子計算や量子通信の理論を，基礎から応用まで勉強するための教科書や資料 - 主に言語とシステム開発に関して
+  - http://language-and-engineering.hatenablog.jp/entry/20140607/QuantumComputationPDFLectureNotes
