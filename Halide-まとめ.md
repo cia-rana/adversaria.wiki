@@ -1,0 +1,32 @@
+# Halide まとめ
+
+## Halide を利用したOSS
+- tvm
+  - https://github.com/dmlc/tvm
+- Halide-HLS
+  - https://github.com/jingpu/Halide-HLS
+- CNTK(Binary Convolution)
+  - https://github.com/Microsoft/CNTK/blob/master/Examples/Extensibility/BinaryConvolution/README.md
+- OpenCV(a part of DNN)
+  - https://github.com/opencv/opencv/tree/master/modules/dnn/src
+
+## Halide 関連論文
+- Automatically Scheduling Halide Image Processing Pipelines
+  - http://graphics.cs.cmu.edu/projects/halidesched/
+- Halide: decoupling algorithms from schedules for high-performance image processing
+  - https://dl.acm.org/citation.cfm?id=3150211
+- Differentiable Image Processing in Halide
+- Helium: Lifting High-Performance Stencil Kernels from Stripped x86 Binaries to Halide DSL Code
+  - http://people.csail.mit.edu/jrk/helium-final.pdf
+- Decoupling Algorithms from the Organization of Computation for High Performance Image Processing
+  - http://people.csail.mit.edu/jrk/jrkthesis.pdf
+- Halide: A Language and Compiler for Optimizing Parallelism, Locality, and Recomputation in Image Processing Pipelines
+  - http://people.csail.mit.edu/jrk/halide-pldi13.pdf
+
+## Halide 関連資料
+- Halide, Darkroom – 画像処理並列化のためのソフトウェア - Denso IT Laboratory researcher's blog sites
+  - https://tech.d-itlab.co.jp/programming/567/
+- Halide による画像処理プログラミング入門
+  - https://www.slideshare.net/fixstars/halide-82788728
+- HalideでつくるDomain Specific Architectureの世界
+  - https://www.slideshare.net/fixstars/halidedomain-specific-architecture-88918793
