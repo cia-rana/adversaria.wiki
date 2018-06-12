@@ -26,6 +26,8 @@
   - http://people.csail.mit.edu/jrk/halide-pldi13.pdf
 
 ## 関連資料
+- Halideのチュートリアルまとめ
+  - https://gist.github.com/cia-rana/103f73cec79a4b7c36459405581f9531
 - Halide, Darkroom – 画像処理並列化のためのソフトウェア - Denso IT Laboratory researcher's blog sites
   - https://tech.d-itlab.co.jp/programming/567/
 - Halide による画像処理プログラミング入門
