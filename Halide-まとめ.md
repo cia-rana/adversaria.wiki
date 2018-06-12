@@ -30,3 +30,5 @@
   - https://www.slideshare.net/fixstars/halide-82788728
 - HalideでつくるDomain Specific Architectureの世界
   - https://www.slideshare.net/fixstars/halidedomain-specific-architecture-88918793
+- Halide to FPGA
+  - https://www.halide2fpga.com/
