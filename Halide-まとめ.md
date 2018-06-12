@@ -32,3 +32,5 @@
   - https://www.slideshare.net/fixstars/halidedomain-specific-architecture-88918793
 - Halide to FPGA
   - https://www.halide2fpga.com/
+- Halideによる画像処理について
+  - https://speakerdeck.com/saturday06/halideniyoruhua-xiang-chu-li-nituite
