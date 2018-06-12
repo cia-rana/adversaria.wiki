@@ -1,6 +1,8 @@
 # Halide まとめ
 
-## Halide を利用したOSS
+[Halide](http://halide-lang.org/) - a language for image processing and computational photography
+
+## OSS
 - tvm
   - https://github.com/dmlc/tvm
 - Halide-HLS
@@ -10,7 +12,7 @@
 - OpenCV(a part of DNN)
   - https://github.com/opencv/opencv/tree/master/modules/dnn/src
 
-## Halide 関連論文
+## 関連論文
 - Automatically Scheduling Halide Image Processing Pipelines
   - http://graphics.cs.cmu.edu/projects/halidesched/
 - Halide: decoupling algorithms from schedules for high-performance image processing
@@ -23,7 +25,7 @@
 - Halide: A Language and Compiler for Optimizing Parallelism, Locality, and Recomputation in Image Processing Pipelines
   - http://people.csail.mit.edu/jrk/halide-pldi13.pdf
 
-## Halide 関連資料
+## 関連資料
 - Halide, Darkroom – 画像処理並列化のためのソフトウェア - Denso IT Laboratory researcher's blog sites
   - https://tech.d-itlab.co.jp/programming/567/
 - Halide による画像処理プログラミング入門
