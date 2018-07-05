@@ -17,6 +17,8 @@
 ### Home Page
 - Quantum Computing Information Site - フィックスターズ
   - https://quantum.fixstars.com/
+- 量子プログラミング - IBM Q Experience, QISKit 入門 – ClassCat® AI Research
+  - http://quantum.classcat.com/
 - T-Wave - 東北大学量子アニーリング研究開発センターT-QARD
   - https://qard.is.tohoku.ac.jp/T-Wave/
 
