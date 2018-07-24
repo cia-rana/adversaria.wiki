@@ -5,6 +5,10 @@
   - https://search.ieice.org/bin/summary.php?id=j101-c_3_166
 - Ising formulations of many NP problems - arXiv.org
   - https://arxiv.org/abs/1302.5843
+- 物理のいらない量子アニーリング入門 - Platinum Data Blog by BrainPad
+  - http://blog.brainpad.co.jp/entry/2017/04/20/160000
+- オペレーションズ・リサーチ　 6月号　2018年　Vol.63　No.6 - 機関誌　 「オペレーションズ・リサーチ」　 Vol.63, 2018年
+  - http://www.orsj.or.jp/e-library/elcorsj.html
 
 ### Application
 - Hokkaido Univ.& Hitachi 2nd New-concept Computing Contest 2017 Problem 2問題解説，寺本　央 
