@@ -4,7 +4,7 @@
 1. Introduction
     1. Quantum Adiabatic Optimization
     1. Ising Spin Glasses
-    1. The Goal of this Paper
+    1. The Goal of This Paper
     1. What Problems Are Easy (to Embed) on Experimental AQO Devices?
 1. Partitioning Problems
     1. Number Partitioning
