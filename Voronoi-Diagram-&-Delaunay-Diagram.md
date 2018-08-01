@@ -1,0 +1,21 @@
+# Voronoi Diagram & Delaunay Diagram
+
+## 単語
+- Voronoi Diagram
+  - Voronoi tessellation
+- Delaunay Diagram
+  - Delaunay triangulation
+
+## 参考文献
+- Delaunay Triangulation using Parallel Incremental Extrapolation on GPUs
+  - https://wwwmpa.mpa-garching.mpg.de/~dnelson/ArepoCUDA/
+- ボロノイ図の作成 - Blogopolisから学ぶ計算幾何
+  - http://gihyo.jp/dev/serial/01/geometry/0011
+- ボロノイ図 - 計算幾何学 Computational Geometry
+  - http://i-health.u-aizu.ac.jp/CompuGeo/2017/handouts/chapter4/Chapter4H2.pdf
+- GPUでボロノイ図を描画する : WebGLを用いてスムーズに描画できる高速アルゴリズム - POSTD
+  - https://postd.cc/voronoi-diagrams/
+- Parallel mesh generation - wikipedia
+  - https://en.wikipedia.org/wiki/Parallel_mesh_generation
+- Centroidal Voronoi tessellation
+  - https://en.wikipedia.org/wiki/Centroidal_Voronoi_tessellation
