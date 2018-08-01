@@ -19,3 +19,5 @@
   - https://en.wikipedia.org/wiki/Parallel_mesh_generation
 - Centroidal Voronoi tessellation
   - https://en.wikipedia.org/wiki/Centroidal_Voronoi_tessellation
+- ドロネー三角形分割 - SlideShare
+  - https://www.slideshare.net/Kinokkory/ss-25736696
