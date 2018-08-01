@@ -5,6 +5,7 @@
   - https://search.ieice.org/bin/summary.php?id=j101-c_3_166
 - Ising formulations of many NP problems - arXiv.org
   - https://arxiv.org/abs/1302.5843
+  - 量子アニーリングを用いた3SAT問題ソルバー: Adiabatic Quantum Algorithms for the NP-Complete Maximum-Weight Independent Set, Exact Cover and 3SAT Problems - https://arxiv.org/abs/1004.2226
 - 物理のいらない量子アニーリング入門 - Platinum Data Blog by BrainPad
   - http://blog.brainpad.co.jp/entry/2017/04/20/160000
 - オペレーションズ・リサーチ　 6月号　2018年　Vol.63　No.6 - 機関誌　 「オペレーションズ・リサーチ」　 Vol.63, 2018年
