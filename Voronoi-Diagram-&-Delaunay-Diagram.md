@@ -1,5 +1,9 @@
 # Voronoi Diagram & Delaunay Diagram
 
+## メモ
+- ボロノイ図→ドロネー三角形分割→EMST→二次近似巡回セールスマン問題　と変換できるらしい
+- "Transitions from Digital Communications to Quantum Communications" の第６章が気になる
+
 ## 単語
 - Voronoi Diagram
   - Voronoi tessellation
