@@ -25,3 +25,5 @@
   - https://en.wikipedia.org/wiki/Centroidal_Voronoi_tessellation
 - ドロネー三角形分割 - SlideShare
   - https://www.slideshare.net/Kinokkory/ss-25736696
+- On recent advances in 2D Constrained Delaunay triangulation algorithms
+  - https://arxiv.org/abs/1707.05949
