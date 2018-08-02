@@ -27,3 +27,6 @@
   - https://www.slideshare.net/Kinokkory/ss-25736696
 - On recent advances in 2D Constrained Delaunay triangulation algorithms
   - https://arxiv.org/abs/1707.05949
+- A parallel GPU-based algorithm for Delaunay edge-flips
+  - http://swp.dcc.uchile.cl/TR/2011/TR_DCC-20110315-003.pdf
+  - なんかよく参考にされている
