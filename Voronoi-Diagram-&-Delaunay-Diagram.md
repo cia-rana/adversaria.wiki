@@ -30,3 +30,5 @@
 - A parallel GPU-based algorithm for Delaunay edge-flips
   - http://swp.dcc.uchile.cl/TR/2011/TR_DCC-20110315-003.pdf
   - なんかよく参考にされている
+- Streaming Computation of Delaunay Triangulations
+  - https://www.cs.unc.edu/~isenburg/papers/ilss-scdt-06.pdf
