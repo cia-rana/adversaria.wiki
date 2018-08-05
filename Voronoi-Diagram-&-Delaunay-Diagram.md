@@ -7,8 +7,10 @@
 ## 単語
 - Voronoi Diagram
   - Voronoi tessellation
+  - Jump Flooding
 - Delaunay Diagram
   - Delaunay triangulation
+  - BRIO(biased randomized insertion order)
 
 ## 参考文献
 - Delaunay Triangulation using Parallel Incremental Extrapolation on GPUs
