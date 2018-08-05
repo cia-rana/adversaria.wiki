@@ -25,6 +25,8 @@
   - http://i-health.u-aizu.ac.jp/CompuGeo/2017/handouts/chapter4/Chapter4H2.pdf
 - GPUでボロノイ図を描画する : WebGLを用いてスムーズに描画できる高速アルゴリズム - POSTD
   - https://postd.cc/voronoi-diagrams/
+  - 元ネタ: Jump Flooding in GPU with Applications to Voronoi Diagram and Distance Transform
+    - https://www.comp.nus.edu.sg/~tants/jfa/i3d06.pdf
 - Parallel mesh generation - wikipedia
   - https://en.wikipedia.org/wiki/Parallel_mesh_generation
 - Centroidal Voronoi tessellation
