@@ -11,7 +11,10 @@
 - Delaunay Diagram
   - Delaunay triangulation
   - BRIO(Biased Randomized Insertion Order)
+    - 空間における参照の局所性を利用するためのソーティングアルゴリズム
+    - 空間インデックスの一種
     - Incremental Constructions con BRIO
+      - http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.8.9689&rep=rep1&type=pdf
 
 ## 参考文献
 - Delaunay Triangulation using Parallel Incremental Extrapolation on GPUs
