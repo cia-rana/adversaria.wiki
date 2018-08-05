@@ -41,3 +41,4 @@
   - https://people.eecs.berkeley.edu/~jrs/papers/dtstalk.pdf
 - Delaunay Tessellations and Voronoi Diagrams in CGAL
   - https://hal.inria.fr/hal-01421021/file/jigsaw.pdf
+- Hardware-Efficient Prediction-Correction-Based Generalized-Voronoi-Diagram Construction and FPGA Implementation
