@@ -10,7 +10,7 @@
   - Jump Flooding
 - Delaunay Diagram
   - Delaunay triangulation
-  - BRIO(biased randomized insertion order)
+  - BRIO(Biased Randomized Insertion Order)
 
 ## 参考文献
 - Delaunay Triangulation using Parallel Incremental Extrapolation on GPUs
