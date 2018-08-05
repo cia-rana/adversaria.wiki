@@ -39,3 +39,5 @@
 - Streaming Computation of Delaunay Triangulations
   - https://www.cs.unc.edu/~isenburg/papers/ilss-scdt-06.pdf
   - https://people.eecs.berkeley.edu/~jrs/papers/dtstalk.pdf
+- Delaunay Tessellations and Voronoi Diagrams in CGAL
+  - https://hal.inria.fr/hal-01421021/file/jigsaw.pdf
