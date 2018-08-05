@@ -11,6 +11,7 @@
 - Delaunay Diagram
   - Delaunay triangulation
   - BRIO(Biased Randomized Insertion Order)
+    - Incremental Constructions con BRIO
 
 ## 参考文献
 - Delaunay Triangulation using Parallel Incremental Extrapolation on GPUs
