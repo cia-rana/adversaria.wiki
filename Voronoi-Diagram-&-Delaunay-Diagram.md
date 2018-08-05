@@ -35,3 +35,4 @@
   - なんかよく参考にされている
 - Streaming Computation of Delaunay Triangulations
   - https://www.cs.unc.edu/~isenburg/papers/ilss-scdt-06.pdf
+  - https://people.eecs.berkeley.edu/~jrs/papers/dtstalk.pdf
