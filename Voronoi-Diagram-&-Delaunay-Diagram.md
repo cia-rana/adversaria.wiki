@@ -41,6 +41,7 @@
 - Streaming Computation of Delaunay Triangulations
   - https://www.cs.unc.edu/~isenburg/papers/ilss-scdt-06.pdf
   - https://people.eecs.berkeley.edu/~jrs/papers/dtstalk.pdf
+  - アウトプットは Streaming Mesh という形式らしい https://www.cs.unc.edu/~isenburg/papers/il-sm-05.pdf
 - Delaunay Tessellations and Voronoi Diagrams in CGAL
   - https://hal.inria.fr/hal-01421021/file/jigsaw.pdf
 - Hardware-Efficient Prediction-Correction-Based Generalized-Voronoi-Diagram Construction and FPGA Implementation
