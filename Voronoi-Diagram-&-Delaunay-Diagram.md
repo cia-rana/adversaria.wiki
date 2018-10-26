@@ -15,6 +15,10 @@
     - 空間インデックスの一種
     - Incremental Constructions con BRIO
       - http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.8.9689&rep=rep1&type=pdf
+    - 分割統治法に基づいたヒルベルトソート
+      - https://www.ipsj-kyushu.jp/page/ronbun/hinokuni/1005/6B/6B-1.pdf
+    - Fast Hilbert Sort Algorithm Without Using Hilbert Indices
+      - https://www.researchgate.net/publication/313074453_Fast_Hilbert_Sort_Algorithm_Without_Using_Hilbert_Indices
 
 ## 参考文献
 - Delaunay Triangulation using Parallel Incremental Extrapolation on GPUs
@@ -45,3 +49,9 @@
 - Delaunay Tessellations and Voronoi Diagrams in CGAL
   - https://hal.inria.fr/hal-01421021/file/jigsaw.pdf
 - Hardware-Efficient Prediction-Correction-Based Generalized-Voronoi-Diagram Construction and FPGA Implementation
+- COMPUTING CONSTRAINED DELAUNAY TRIANGULATIONS
+  - http://www.geom.uiuc.edu/~samuelp/del_project.html
+  - Guibas と Stolfi によって提案された分割統治に基づくドロネー三角形分割
+- ParaStream: A parallel streaming Delaunay triangulation algorithm for LiDAR points on multicore architectures
+  - https://www.sciencedirect.com/science/article/pii/S0098300411000598
+  - http://www.pointclouds.nl/docs/10_Parallel%20streaming%20TIN_guanxuefeng%20v3.pdf
