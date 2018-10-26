@@ -55,3 +55,12 @@
 - ParaStream: A parallel streaming Delaunay triangulation algorithm for LiDAR points on multicore architectures
   - https://www.sciencedirect.com/science/article/pii/S0098300411000598
   - http://www.pointclouds.nl/docs/10_Parallel%20streaming%20TIN_guanxuefeng%20v3.pdf
+
+## 応用例
+- Scalable Surface Reconstruction from Point Clouds with Extreme Scale and Density Diversity
+  - https://arxiv.org/abs/1705.00949
+  - CVPR 2017
+- High-Performance and Tunable Stereo Reconstruction
+  - https://arxiv.org/abs/1511.00758
+  - https://ieeexplore.ieee.org/document/7487488
+  - ICRA 2016
