@@ -20,6 +20,20 @@
     - Fast Hilbert Sort Algorithm Without Using Hilbert Indices
       - https://www.researchgate.net/publication/313074453_Fast_Hilbert_Sort_Algorithm_Without_Using_Hilbert_Indices
 
+## ドロネー三角形分割の主要なアルゴリズム
+### Divide and conquer(D&C) algorithms
+- 点集合の部分集合に対して三角形分割をし、その結果をマージする
+- 点集合の部分集合の要素数がある閾値を下回るまで点集合を分割する
+- 部分集合に対する三角形分割のアルゴリズムは以下のアルゴリズムを用いる
+
+### Incremental insertion algorithms
+### Gift-wrapping algorithms
+### Convex hull based algorithms
+### Plane sweep algorithms
+#### Fortune's sweep-line algorithm
+#### Žalik’s sweep-line algorithm
+#### the sweep-circle algorithm proposed by Adam et. atl.
+
 ## 参考文献
 - Delaunay Triangulation using Parallel Incremental Extrapolation on GPUs
   - https://wwwmpa.mpa-garching.mpg.de/~dnelson/ArepoCUDA/
