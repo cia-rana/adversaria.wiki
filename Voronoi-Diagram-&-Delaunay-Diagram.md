@@ -27,8 +27,23 @@
 - 部分集合に対する三角形分割のアルゴリズムは以下のアルゴリズムを用いる
 
 ### Incremental insertion algorithms
+- 点をひとつづつ追加していくアルゴリズム
+- 追加した点を内包する三角形を3つの三角形に分割する
+- 分割した三角形が circumcircle criterion を満たすかチェックする
+- 満たさない場合は辺をフリップし、新しくできた三角形に対して再び circumcircle criterion を満たすかチェックする
+- 全ての三角形が circumcircle criterion を満たすまでこの操作を再帰的に繰り返す
+- 点集合を内包する巨大な三角形からスタートする
+
 ### Gift-wrapping algorithms
+- 単一のドロネー三角形からスタートし、次の有効なドロネー三角形を探していく
+- 次の有効な三角形は、既に有効なドロネー三角形の辺を持つ三角形の中から探す
+
 ### Convex hull based algorithms
+- 点集合を三次元空間上に拡張する（球に関する反転変換）
+- 拡張した点集合の convex hull を求める
+- convex hull を二次元空間に射影する
+- 射影した辺がドロネー三角形を構成する
+
 ### Plane sweep algorithms
 #### Fortune's sweep-line algorithm
 #### Žalik’s sweep-line algorithm
