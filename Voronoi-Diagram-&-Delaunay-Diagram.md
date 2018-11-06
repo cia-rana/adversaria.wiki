@@ -41,13 +41,32 @@
 ### Convex hull based algorithms
 - 点集合を三次元空間上に拡張する（球に関する反転変換）
 - 拡張した点集合の convex hull を求める
-- convex hull を二次元空間に射影する
-- 射影した辺がドロネー三角形を構成する
+- convex hull の任意の2点が辺で繋がれている場合元の対応する2点も辺で繋ぐ、という操作を行うと、それらの辺はドロネー三角形分割を構成している
 
 ### Plane sweep algorithms
+- 別名 sweep line algorithm
+- まず初めに点集合を x 座標に関してソートする
+- sweep-line で平面上を x 軸方向に 走査し、イベントポイントで止める
+- 走査し終わった点の一部はドロネー三角形分割の処理が終了しているため、それらの点はメモリから解放できる
+- 最後のイベントポイントを操作し終わったとき、ドロネー三角形分割の処理を終了する
+
 #### Fortune's sweep-line algorithm
+- ドロネー三角形分割に対し、いくつかのイベントポイントでドロネー三角形を追加する
+- このアルゴリズムは2種類の state 集合を管理する
+  - sweep-line state
+    - _frontier_ と呼ばれるソート済みリスト
+  - event queue(priority queue)
+    - sweep-line が次に移動する位置を管理する
+    - _site events_ と _circle events_ の2種類ある
+    - site events は sweep-line が点に達したときに発生する
+    - circle events は frontier にある3つの連続する点を通る円の頭に達したときに発生する
+  - sweep-line が circle event を通過してドロネー三角形を探すとき、sweep-line のデータ構造と event queue を更新する
+
 #### Žalik’s sweep-line algorithm
+- _legalization_ を元にしたアルゴリズム
+
 #### the sweep-circle algorithm proposed by Adam et. atl.
+- ダイアグラムに対し、いくつかのイベントポイントで有効なドロネー辺とドロネー領域を追加する
 
 ## 参考文献
 - Delaunay Triangulation using Parallel Incremental Extrapolation on GPUs
