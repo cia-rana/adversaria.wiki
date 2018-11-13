@@ -53,20 +53,42 @@
 #### Fortune's sweep-line algorithm
 - ドロネー三角形分割に対し、いくつかのイベントポイントでドロネー三角形を追加する
 - このアルゴリズムは2種類の state 集合を管理する
-  - sweep-line state
-    - _frontier_ と呼ばれるソート済みリスト
+  - beach-line state
+    - 母点を焦点とし sweep-line を準線とする放物線の組み合わせからなる波状の線を beach-line と呼ぶ
+    - 放物線の交点を breakpoint と呼ぶ
+    - 放物線を生成するとき、既存の放物線と新しい放物線がどこで交わるか探索しやすくするために、breakopint を作る左右の放物線の母点と breakpoint の x 座標の値をまとめてひとつの要素とし、breakpoint の x 座標の値が小さい順に並ぶようにその要素を二分探索木で管理する
   - event queue(priority queue)
     - sweep-line が次に移動する位置を管理する
-    - _site events_ と _circle events_ の2種類ある
-    - site events は sweep-line が点に達したときに発生する
-    - circle events は frontier にある3つの連続する点を通る円の頭に達したときに発生する
-  - sweep-line が circle event を通過してドロネー三角形を探すとき、sweep-line のデータ構造と event queue を更新する
+    - event は _site events_ と _circle events_ の2種類ある
+    - site events は sweep-line が母点に達したときに発生する
+      - site events 発生後、放物線ができる
+    - circle events は sweep-line が連続する3つの放物線の母点を通る円の頭に達したときに発生する
+      - circle events が発生したとき3つの放物線のうち真ん中の放物線が消え、円の中心が残り二つの放物線が構成する breakpoint となる
 
 #### Žalik’s sweep-line algorithm
-- _legalization_ を元にしたアルゴリズム
+- sweep-line アルゴリズムに _legalization criterion_ （合法化基準）を追加したアルゴリズム
+- 2つのポリラインで母点を覆う
+- 1つは _advancing front_ と呼ばれる
+- もう1つは _lower convex hull_ と呼ばれる convex hull の下部分を構成する
+- アルゴリズムのメインアイディアは次の通り
+  - 最初に頂点が逆時計回りになるように三角形を構成し、advancing front と lower convex hull を初期化しておく
+  - 最初のm(≧3)個の点が共線性を示すかどうかで、15個の構成が考えられる。
+  - sweep-line を動かしていき母点にさしかかったとき、母点から advancing front に垂線を下ろす
+  - advancing front に当たったかどうかによって4つの場合（HIT, ON-EDGE, LEFT, RIGHT）が考えられる
+  - HIT の場合、垂線の始点の母点をv_i、advancing front の左右の点を v_L, v_Rとすると、v_i, v_L, v_Rがなす円内に母点がある場合、その点とv_iを結び、v_iとv_L、v_iとv_Rそれぞれで advancing front を構成する
+  - ここで構成された advancing front とそれに続く advancing front のなす角が π/2 以下であれば再び advancing front を更新する
+  - ON-EDGE, LEFT, RIGHT の場合については元の論文を参照
 
-#### the sweep-circle algorithm proposed by Adam et. atl.
+#### the sweep-circle algorithm proposed by Adam et al.
 - ダイアグラムに対し、いくつかのイベントポイントで有効なドロネー辺とドロネー領域を追加する
+- sweep-line は中心Oの成長する円Cとする（sweep-circle）
+- 母点を中心Oに近い順にソートしておく
+- _site event_ と _ultimate point event_ の2つのイベントに従って処理を行う
+- site event は sweep-circle が母点に到達したときに発生する
+- ultimate point event は最前線の母点3つからなる円上にある中心Oから最も遠い点に sweep-circle が到達したときに発生する
+- site events（ultimate point events）はダイアグラムに対しドロネー辺（ドロネー領域）を追加する
+- ある円がCに含まれ、sおよびt（領域の全ての母点）を通り、内部に母点を含まないとき、辺e(s, t)（領域）が有効であるという
+- 
 
 ## 参考文献
 - Delaunay Triangulation using Parallel Incremental Extrapolation on GPUs
