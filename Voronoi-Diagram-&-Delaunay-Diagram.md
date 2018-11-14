@@ -97,6 +97,10 @@
   - site events の個数がn個
   - n個の母点によりドロネー三角形を最大2n-4個作れるため、ultimate point eventsの個数も2n-4個
 
+## 基本事項
+### 外接円に点が含まれているかのチェック
+多くのアルゴリズムで外接円に点が含まれているかチェック（in-circle tests）している。頂点A, B, Cが時計回りにソートされていると仮定したとき、三角形ABCの外接円に点Dが含まれているかどうかは次の行列式が正であることを示せばよい。
+
 ## 参考文献
 - Delaunay Triangulation using Parallel Incremental Extrapolation on GPUs
   - https://wwwmpa.mpa-garching.mpg.de/~dnelson/ArepoCUDA/
