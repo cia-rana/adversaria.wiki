@@ -132,6 +132,15 @@
 - ParaStream: A parallel streaming Delaunay triangulation algorithm for LiDAR points on multicore architectures
   - https://www.sciencedirect.com/science/article/pii/S0098300411000598
   - http://www.pointclouds.nl/docs/10_Parallel%20streaming%20TIN_guanxuefeng%20v3.pdf
+- A 3D Sweep Hull Algorithm for computing Convex Hulls and Delaunay Triangulation
+  - https://arxiv.org/abs/1602.04707
+  -  Steve Fortune's Sweep-Line algorithm、qhull (from qhull.org)、S-HullPro と 提案手法（NAW: Newton Apple Wrapper）を比較している
+- S-hull: a fast radial sweep-hull routine for Delaunay triangulation
+  - https://arxiv.org/abs/1604.01428
+  - qhull より速いらしい
+- Incremental 2D Delaunay triangulation core implementation on FPGA for surface reconstruction via high-level synthesis
+  - https://ieeexplore.ieee.org/document/8247736
+  - Incremental insertion algorithms を高位合成で実装してるけどイマイチ工夫が見られない
 
 ## 応用例
 - Scalable Surface Reconstruction from Point Clouds with Extreme Scale and Density Diversity
