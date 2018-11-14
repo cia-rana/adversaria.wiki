@@ -101,6 +101,8 @@
 ### 外接円に点が含まれているかのチェック
 多くのアルゴリズムで外接円に点が含まれているかチェック（in-circle tests）している。頂点A, B, Cが時計回りにソートされていると仮定したとき、三角形ABCの外接円に点Dが含まれているかどうかは次の行列式が正であることを示せばよい。
 
+![det for in-circle tests](https://wikimedia.org/api/rest_v1/media/math/render/svg/9ff64b2e4384c6903ffcb17bf4ef4f95dbad0652)
+
 ## 参考文献
 - Delaunay Triangulation using Parallel Incremental Extrapolation on GPUs
   - https://wwwmpa.mpa-garching.mpg.de/~dnelson/ArepoCUDA/
