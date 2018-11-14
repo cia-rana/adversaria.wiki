@@ -88,7 +88,14 @@
 - ultimate point event は最前線の母点3つからなる円上にある中心Oから最も遠い点に sweep-circle が到達したときに発生する
 - site events（ultimate point events）はダイアグラムに対しドロネー辺（ドロネー領域）を追加する
 - ある円がCに含まれ、sおよびt（領域の全ての母点）を通り、内部に母点を含まないとき、辺e(s, t)（領域）が有効であるという
-- 
+- Cが成長し母点sに到達したときに、sとともにドロネー三角形を構成するような最前線の母点tを探す
+- 母点sを frontal edge の端とするために、二分探索木を用いる
+  - frontal edge は作成されたときに木に追加され、最前ではなくなったときに木から削除される
+- Oに最も近い ultimate point を探すために、Oからの距離順に ultimate point をバランス二分探索木に追加する
+  - ultimate point は作成されたときに木に追加され、必要がなくなったときに木から削除される
+- イベントポイントの個数は最大3n-4個
+  - site events の個数がn個
+  - n個の母点によりドロネー三角形を最大2n-4個作れるため、ultimate point eventsの個数も2n-4個
 
 ## 参考文献
 - Delaunay Triangulation using Parallel Incremental Extrapolation on GPUs
