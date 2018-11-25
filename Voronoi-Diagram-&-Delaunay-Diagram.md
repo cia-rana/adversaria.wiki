@@ -60,9 +60,11 @@
   - event queue(priority queue)
     - sweep-line が次に移動する位置を管理する
     - event は _site events_ と _circle events_ の2種類ある
-    - site events は sweep-line が母点に達したときに発生する
+    - site events
+      - 初期化時に母点に対応する site events を event queue を追加する
       - site events 発生後、放物線ができる
-    - circle events は sweep-line が連続する3つの放物線の母点を通る円の頭に達したときに発生する
+    - circle events
+      - site event が発生し放物線ができたときに、その放物線と両隣の放物線（連続する3つの放物線）の焦点（母点）を通る円の頭に対応する circle events を event queue を追加する
       - circle events が発生したとき3つの放物線のうち真ん中の放物線が消え、円の中心が残り二つの放物線が構成する breakpoint となる
 
 #### Žalik’s sweep-line algorithm
