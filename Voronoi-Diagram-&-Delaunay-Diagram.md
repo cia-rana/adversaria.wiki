@@ -149,6 +149,7 @@
   - Incremental insertion algorithms を高位合成で実装してるけどイマイチ工夫が見られない
 - Computing the sign or the value of the determinant of an integer matrix, a complexity survey
   - ∀x∈Zを要素に持つ行列の行列式の符号や値を計算するサーベイ
+  - Õ: The symbol, pronounced soft-O, is used as a variant of big O notation that ignores logarithmic factors.
 
 ## 応用例
 - Scalable Surface Reconstruction from Point Clouds with Extreme Scale and Density Diversity
