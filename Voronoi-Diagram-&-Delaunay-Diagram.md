@@ -1,7 +1,7 @@
 # Voronoi Diagram & Delaunay Diagram
 
 ## メモ
-- ボロノイ図→ドロネー三角形分割→EMST→二次近似巡回セールスマン問題　と変換できるらしい
+- ボロノイ図↔ドロネー三角形分割→EMST→二次近似巡回セールスマン問題　と変換できるらしい
 - "Transitions from Digital Communications to Quantum Communications" の第６章が気になる
 
 ## 単語
@@ -156,6 +156,7 @@
     - 高速に計算するというより、それぞれ b, b+1 bits 以内で計算するアルゴリズムが紹介されていた
 - An Efficient Implementation of Fortune’s Plane-Sweep Algorithm for Voronoi Diagrams
   - http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.83.5571&rep=rep1&type=pdf
+  - SPARCstation IPC 上で Fortune's algorithm を高効率で実行する方法を提案
 
 ## 実装
 - Fortune's Voronoi algorithm implemented in C++
