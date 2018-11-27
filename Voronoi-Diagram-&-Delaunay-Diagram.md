@@ -154,6 +154,14 @@
   - Õ: The symbol, pronounced soft-O, is used as a variant of big O notation that ignores logarithmic factors.
   - 2x2, 3x3 行列に特化した論文「Evaluating signs of determinants using single-precision arithmetic」
     - 高速に計算するというより、それぞれ b, b+1 bits 以内で計算するアルゴリズムが紹介されていた
+- An Efficient Implementation of Fortune’s Plane-Sweep Algorithm for Voronoi Diagrams
+  - http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.83.5571&rep=rep1&type=pdf
+
+## 実装
+- Fortune's Voronoi algorithm implemented in C++
+  - http://skynet.ie/~sos/mapviewer/voronoi.php
+- Fortune's algorithm implemented in JavaScript
+  - https://github.com/gorhill/Javascript-Voronoi
 
 ## 応用例
 - Scalable Surface Reconstruction from Point Clouds with Extreme Scale and Density Diversity
