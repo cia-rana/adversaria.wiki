@@ -163,6 +163,8 @@
   - http://skynet.ie/~sos/mapviewer/voronoi.php
 - Fortune's algorithm implemented in JavaScript
   - https://github.com/gorhill/Javascript-Voronoi
+- Implementation of Fortune's Algorithm in Processing
+  - https://github.com/njanakiev/fortune-algorithm
 
 ## 応用例
 - Scalable Surface Reconstruction from Point Clouds with Extreme Scale and Density Diversity
