@@ -1,7 +1,7 @@
 # Voronoi Diagram & Delaunay Diagram
 
 ## メモ
-- ボロノイ図↔ドロネー三角形分割→EMST→二次近似巡回セールスマン問題　と変換できるらしい
+- ボロノイ図→ドロネー三角形分割→EMST→二次近似巡回セールスマン問題　と変換できるらしい
 - "Transitions from Digital Communications to Quantum Communications" の第６章が気になる
 
 ## 単語
@@ -105,6 +105,21 @@
 
 ![det for in-circle tests](https://wikimedia.org/api/rest_v1/media/math/render/svg/9ff64b2e4384c6903ffcb17bf4ef4f95dbad0652)
 
+## ヒープ（priority queue）
+- FPGA Based Binary Heap Implementation: With an Application to Web Based Anomaly Prioritization
+  - 
+- An efficient FPGA priority queue implementation with application to the routing problem
+  - FPGA CAD flow の routing phase （[VPR](http://docs.verilogtorouting.org/en/latest/vpr/)）を FPGA でアクセラレーションしようという内容
+  - その過程でブロック RAM を用いて priority queue (FPGA QuickQ)を構築する
+  - 「Bhagwan and Lin」「Chao and Uzun」「Moon, Rexford and Shin」が考えた手法もあるがこれらは少ない要素しか扱えないため、QuickQ を提案した
+  - QuickQ のデータ構造はソート済みの配列のようになっている
+  - 要素挿入は配列の先頭から値を比較し、挿入すべき位置にある要素と挿入する要素を交換する
+  - 入れ替えられた要素は要素の挿入と同様に、挿入した位置の一つ後ろから要素を比較・交換を行う
+  - 要素の取得については書かれてなかった（`data_it_o` の線はあったけど・・・）
+- Dual port memory based heapsort implementation for FPGA
+  - デュアルポートメモリ（BRAM など FPGA 内部にあるランダムアクセス可能なメモリ）でヒープソートを行う
+  - 一つの要素に対する操作はソーターの容量によらず 2 clock で完了する
+
 ## 参考文献
 - Delaunay Triangulation using Parallel Incremental Extrapolation on GPUs
   - https://wwwmpa.mpa-garching.mpg.de/~dnelson/ArepoCUDA/
@@ -154,17 +169,6 @@
   - Õ: The symbol, pronounced soft-O, is used as a variant of big O notation that ignores logarithmic factors.
   - 2x2, 3x3 行列に特化した論文「Evaluating signs of determinants using single-precision arithmetic」
     - 高速に計算するというより、それぞれ b, b+1 bits 以内で計算するアルゴリズムが紹介されていた
-- An Efficient Implementation of Fortune’s Plane-Sweep Algorithm for Voronoi Diagrams
-  - http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.83.5571&rep=rep1&type=pdf
-  - SPARCstation IPC 上で Fortune's algorithm を高効率で実行する方法を提案
-
-## 実装
-- Fortune's Voronoi algorithm implemented in C++
-  - http://skynet.ie/~sos/mapviewer/voronoi.php
-- Fortune's algorithm implemented in JavaScript
-  - https://github.com/gorhill/Javascript-Voronoi
-- Implementation of Fortune's Algorithm in Processing
-  - https://github.com/njanakiev/fortune-algorithm
 
 ## 応用例
 - Scalable Surface Reconstruction from Point Clouds with Extreme Scale and Density Diversity
