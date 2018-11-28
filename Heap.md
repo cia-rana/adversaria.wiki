@@ -12,4 +12,4 @@
 - Pairing heap
 - Skew heap
 - Soft heap
-- Ternary heap
+- Ternary heap（三分ヒープ）
