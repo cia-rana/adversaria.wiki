@@ -27,6 +27,7 @@
 - 部分集合に対する三角形分割のアルゴリズムは以下のアルゴリズムを用いる
 
 ### Incremental insertion algorithms
+- Bowyer–Watson algorithm が主流
 - 点をひとつづつ追加していくアルゴリズム
 - 追加した点を内包する三角形を3つの三角形に分割する
 - 分割した三角形が circumcircle criterion を満たすかチェックする
