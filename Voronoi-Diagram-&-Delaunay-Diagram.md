@@ -108,7 +108,6 @@
 ## ヒープ（priority queue）
 
 - FPGA Based Binary Heap Implementation: With an Application to Web Based Anomaly Prioritization
-  - 
 - An efficient FPGA priority queue implementation with application to the routing problem
   - FPGA CAD flow の routing phase （[VPR](http://docs.verilogtorouting.org/en/latest/vpr/)）を FPGA でアクセラレーションしようという内容
   - その過程でブロック RAM を用いて priority queue (FPGA QuickQ)を構築する
