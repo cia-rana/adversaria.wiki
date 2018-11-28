@@ -13,3 +13,7 @@
 - Skew heap
 - Soft heap
 - Ternary heap（三分ヒープ）
+
+## 参考
+- 2011/12/19 - Leftist Heap & Skew Heap - bunny loves optimized games
+  - http://hos.ac/blog/#blog0001
