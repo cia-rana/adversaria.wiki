@@ -10,7 +10,7 @@
 - D-ary heap
 - Leftist heap
 - Pairing heap
-- Skew heap
+- Skew heap（ねじれヒープ）
 - Soft heap
 - Ternary heap（三分ヒープ）
 
