@@ -1,7 +1,7 @@
 # Voronoi Diagram & Delaunay Diagram
 
 ## メモ
-- ボロノイ図→ドロネー三角形分割→EMST→二次近似巡回セールスマン問題　と変換できるらしい
+- ボロノイ図↔ドロネー三角形分割→EMST→二次近似巡回セールスマン問題　と変換できるらしい
 - "Transitions from Digital Communications to Quantum Communications" の第６章が気になる
 
 ## 単語
@@ -106,6 +106,7 @@
 ![det for in-circle tests](https://wikimedia.org/api/rest_v1/media/math/render/svg/9ff64b2e4384c6903ffcb17bf4ef4f95dbad0652)
 
 ## ヒープ（priority queue）
+
 - FPGA Based Binary Heap Implementation: With an Application to Web Based Anomaly Prioritization
   - 
 - An efficient FPGA priority queue implementation with application to the routing problem
@@ -169,6 +170,17 @@
   - Õ: The symbol, pronounced soft-O, is used as a variant of big O notation that ignores logarithmic factors.
   - 2x2, 3x3 行列に特化した論文「Evaluating signs of determinants using single-precision arithmetic」
     - 高速に計算するというより、それぞれ b, b+1 bits 以内で計算するアルゴリズムが紹介されていた
+- An Efficient Implementation of Fortune’s Plane-Sweep Algorithm for Voronoi Diagrams
+  - http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.83.5571&rep=rep1&type=pdf
+  - SPARCstation IPC 上で Fortune's algorithm を高効率で実行する方法を提案
+
+## 実装
+- Fortune's Voronoi algorithm implemented in C++
+  - http://skynet.ie/~sos/mapviewer/voronoi.php
+- Fortune's algorithm implemented in JavaScript
+  - https://github.com/gorhill/Javascript-Voronoi
+- Implementation of Fortune's Algorithm in Processing
+  - https://github.com/njanakiev/fortune-algorithm
 
 ## 応用例
 - Scalable Surface Reconstruction from Point Clouds with Extreme Scale and Density Diversity
