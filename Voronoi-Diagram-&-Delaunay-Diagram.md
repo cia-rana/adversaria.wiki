@@ -176,6 +176,8 @@
 - An Efficient Implementation of Fortune’s Plane-Sweep Algorithm for Voronoi Diagrams
   - http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.83.5571&rep=rep1&type=pdf
   - SPARCstation IPC 上で Fortune's algorithm を高効率で実行する方法を提案
+- High-performance Pipelined Architecture for Tree-based IP lookup Engine on FPGA
+  - http://halcyon.usc.edu/~pk/prasannawebsite/papers/2013/rock-RAW-2013.pdf
 
 ## 実装
 - Fortune's Voronoi algorithm implemented in C++
