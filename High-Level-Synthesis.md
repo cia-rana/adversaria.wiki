@@ -14,6 +14,7 @@
 ## 参考文献
 - Vivado Design Suite チュートリアル - 高位合成 UG871(v2018.1) 2018年4月4日
   - https://japan.xilinx.com/support/documentation/sw_manuals_j/xilinx2018_1/ug871-vivado-high-level-synthesis-tutorial.pdf
+  - v2018.2 はこちら（英語）→ https://www.xilinx.com/support/documentation/sw_manuals/xilinx2018_2/ug871-vivado-high-level-synthesis-tutorial.pdf
   - 第１章：チュートリアルの説明
   - 第２章：高位合成の概要
   - 第３章：C 検証
@@ -27,6 +28,7 @@
   - 第11章：System Generator for DSP での HLS IP の使用
 - Vivado Design Suite ユーザーガイド - 高位合成 UG902(v2018.1) 2018年4月4日
   - https://japan.xilinx.com/support/documentation/sw_manuals_j/xilinx2018_1/ug902-vivado-high-level-synthesis.pdf
+  - v2018.2 はこちら（英語）→ https://www.xilinx.com/support/documentation/sw_manuals/xilinx2018_2/ug902-vivado-high-level-synthesis.pdf
   - 第１章：高位合成
   - 第２章：高位合成の C ライブラリ
   - 第３章：高位合成コーディングスタイル
