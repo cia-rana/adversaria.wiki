@@ -5,6 +5,12 @@
 - Cデザインファイルが複数ある場合や、テストベンチとそのテストベンチで使用するファイルはプロジェクト作成時に全て追加する必要がある
   - 含めていないファイルがある場合は、CおよびRTLシミュレーションでエラーになることがある
 
+### Intel FPGA における HLS
+- デザインフロー
+  - Intel HLS Compiler で HDL を生成
+  - Quartus Prime で HDL を FPGA 書き込み用ファイルに変換し、FPGAに書き込む
+  - FPGA の 動作をチェックするために Nios II SBT でテスト用ソフトウェアを実行する
+
 ## 参考文献
 - Vivado Design Suite チュートリアル - 高位合成 UG871(v2018.1) 2018年4月4日
   - https://japan.xilinx.com/support/documentation/sw_manuals_j/xilinx2018_1/ug871-vivado-high-level-synthesis-tutorial.pdf
@@ -25,3 +31,5 @@
   - 第２章：高位合成の C ライブラリ
   - 第３章：高位合成コーディングスタイル
   - 第４章：高位合成リファレンスガイド
+- HLS はじめてガイド - 簡易チュートリアル
+  - https://www.altima.jp/members/p1-literature/1-software/1-altera/088_hls_bgnr_tutorial.cfm
