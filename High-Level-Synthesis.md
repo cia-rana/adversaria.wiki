@@ -33,5 +33,8 @@
   - 第２章：高位合成の C ライブラリ
   - 第３章：高位合成コーディングスタイル
   - 第４章：高位合成リファレンスガイド
+- Vivado HLS 最適化手法ガイド - UG871 (v2018.1) 2018年04月04日
+  - https://japan.xilinx.com/support/documentation/sw_manuals_j/xilinx2018_1/ug871-vivado-high-level-synthesis-tutorial.pdf
+  - v2018.1 英語版はこちら → https://www.xilinx.com/support/documentation/sw_manuals/xilinx2018_1/ug1270-vivado-hls-opt-methodology-guide.pdf
 - HLS はじめてガイド - 簡易チュートリアル
   - https://www.altima.jp/members/p1-literature/1-software/1-altera/088_hls_bgnr_tutorial.cfm
