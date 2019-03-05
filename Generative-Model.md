@@ -6,7 +6,7 @@
 ## GAN
 ### GANの仕組み
 
-ノイズZを入力として訓練データXと似たようなデータを出力するGeneratorと、あるデータが訓練データかGeneratorが生成したデータかを識別するDiscriminatorという2種類のネットワークからなる。Discriminator、Generatorの順に交互に学習する。
+ノイズZを入力として訓練データXと似たようなデータを出力する**Generator**と、あるデータが訓練データかGeneratorが生成したデータかを識別する**Discriminator**という2種類のネットワークからなる。Discriminator、Generatorの順で交互に学習する。
 
 ### GANの種類
 - 一般的なGAN
