@@ -11,7 +11,7 @@
 ### GANの種類
 - 一般的なGAN
   - DCGAN(Deep Convolutional GAN)
-  - LAPGAN(Laplacian Pyramid of Generative Adversarial Networks)
+  - LAPGAN(Laplacian Pyramid of GANs)
   - PGGAN(Progressive Growing of GANs)
   - WGAN(Wasserstein GANs)
   - WGAN-gp
