@@ -186,6 +186,8 @@
   - https://github.com/gorhill/Javascript-Voronoi
 - Implementation of Fortune's Algorithm in Processing
   - https://github.com/njanakiev/fortune-algorithm
+- golaunator: Delaunay Triangulator in Go
+  - https://github.com/cia-rana/golaunator
 
 ## 応用例
 - Scalable Surface Reconstruction from Point Clouds with Extreme Scale and Density Diversity
